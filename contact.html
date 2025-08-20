@@ -1,0 +1,211 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Malik Subhan Rauf{% endblock %}
+
+{% block content %}
+<!-- Contact Hero Section -->
+<section class="contact-hero network-connections-bg">
+    <div class="network-connections"></div>
+    <div class="supply-chain-nodes"></div>
+    <div class="container">
+        <div class="contact-hero-content text-center">
+            <h1 class="page-title fade-in-up">
+                <span class="highlight-text">Get in Touch</span>
+            </h1>
+            <p class="page-subtitle fade-in-up delay-1">
+                Ready to help with your pharmaceutical needs. Contact me for immediate assistance.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form Section -->
+<section class="contact-form-section glowing-grid-bg">
+    <div class="glowing-grid"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="contact-form-card">
+                    <div class="form-header">
+                        <h2 class="form-title">
+                            <i class="fas fa-envelope glow-icon"></i>
+                            Send Your Medicine Requirements
+                        </h2>
+                        <p class="form-description">
+                            Fill out the form below and I'll get back to you within 2-4 hours with availability and pricing information.
+                        </p>
+                    </div>
+                    
+                    <form method="POST" class="medical-form">
+                        {{ form.hidden_tag() }}
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating">
+                                    {{ form.name(class="form-control medical-input", placeholder="Your Full Name") }}
+                                    {{ form.name.label(class="form-label") }}
+                                    <div class="input-glow"></div>
+                                </div>
+                                {% if form.name.errors %}
+                                    <div class="form-error">
+                                        {% for error in form.name.errors %}
+                                            <i class="fas fa-exclamation-circle"></i> {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                            
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating">
+                                    {{ form.email(class="form-control medical-input", placeholder="your.email@example.com") }}
+                                    {{ form.email.label(class="form-label") }}
+                                    <div class="input-glow"></div>
+                                </div>
+                                {% if form.email.errors %}
+                                    <div class="form-error">
+                                        {% for error in form.email.errors %}
+                                            <i class="fas fa-exclamation-circle"></i> {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating">
+                                    {{ form.phone(class="form-control medical-input", placeholder="+92 300 1234567") }}
+                                    {{ form.phone.label(class="form-label") }}
+                                    <div class="input-glow"></div>
+                                </div>
+                                {% if form.phone.errors %}
+                                    <div class="form-error">
+                                        {% for error in form.phone.errors %}
+                                            <i class="fas fa-exclamation-circle"></i> {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                            
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating">
+                                    {{ form.medicine_requirement(class="form-control medical-input", placeholder="e.g., Oncology medicines, Chemotherapy drugs") }}
+                                    {{ form.medicine_requirement.label(class="form-label") }}
+                                    <div class="input-glow"></div>
+                                </div>
+                                {% if form.medicine_requirement.errors %}
+                                    <div class="form-error">
+                                        {% for error in form.medicine_requirement.errors %}
+                                            <i class="fas fa-exclamation-circle"></i> {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="form-floating">
+                                {{ form.message(class="form-control medical-textarea", placeholder="Please describe your medicine requirements, urgency level, and any specific questions...", rows="5") }}
+                                {{ form.message.label(class="form-label") }}
+                                <div class="input-glow"></div>
+                            </div>
+                            {% if form.message.errors %}
+                                <div class="form-error">
+                                    {% for error in form.message.errors %}
+                                        <i class="fas fa-exclamation-circle"></i> {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary medical-btn glow-btn submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                <span class="btn-text">Send Message</span>
+                                <div class="btn-loader">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Information Section -->
+<section class="contact-info-section molecular-grid-bg">
+    <div class="molecular-grid"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="contact-info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4 class="info-title">Email</h4>
+                    <p class="info-content">
+                        <a href="mailto:maliksubi@hotmail.com">maliksubi@hotmail.com</a>
+                    </p>
+                    <div class="info-note">Response within 2-4 hours</div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="contact-info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4 class="info-title">Service Areas</h4>
+                    <p class="info-content">
+                        Rawalpindi & Islamabad<br>
+                        Pakistan
+                    </p>
+                    <div class="info-note">24-48 hour delivery</div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="contact-info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h4 class="info-title">Direct Contact</h4>
+                    <p class="info-content">
+                        <a href="tel:+923400100704">+92 340 0100704</a><br>
+                        <a href="https://wa.me/923400100704" target="_blank">WhatsApp Available</a>
+                    </p>
+                    <div class="info-note">24/7 for emergencies</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Emergency Notice Section -->
+<section class="emergency-section pulsing-alert-bg">
+    <div class="pulsing-alert"></div>
+    <div class="container">
+        <div class="emergency-card">
+            <div class="emergency-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="emergency-content">
+                <h3 class="emergency-title">Urgent Medicine Requirements?</h3>
+                <p class="emergency-description">
+                    For life-critical oncology medicines and emergency pharmaceutical needs, contact me immediately for fastest response.
+                </p>
+                <a href="tel:+923400100704" class="btn btn-danger emergency-btn">
+                    <i class="fas fa-phone"></i>
+                    Call Now: +92 340 0100704
+                </a>
+                <a href="https://wa.me/923400100704" target="_blank" class="btn btn-success emergency-btn ms-2">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

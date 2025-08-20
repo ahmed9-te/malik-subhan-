@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block title %}Malik Subhan Rauf - Pharmaceutical Sales & Oncology Medicine Supply{% endblock %}
+
+{% block content %}
+<!-- Hero Section with DNA Animation -->
+<section class="hero-section dna-background">
+    <div class="dna-animation"></div>
+    <div class="floating-molecules"></div>
+    <div class="container">
+        <div class="hero-content text-center">
+            <h1 class="hero-title fade-in-up">
+                <span class="highlight-text">Malik Subhan Rauf</span>
+            </h1>
+            <h2 class="hero-subtitle fade-in-up delay-1">
+                9+ Years in Pharmaceutical Sales & Oncology Medicine Supply
+            </h2>
+            <p class="hero-description fade-in-up delay-2">
+                Trusted by Doctors, Wholesalers & Oncology Patients
+            </p>
+            <div class="hero-buttons fade-in-up delay-3">
+                <a href="{{ url_for('contact') }}" class="btn btn-primary medical-btn glow-btn">
+                    <i class="fas fa-envelope"></i>
+                    Get in Touch
+                </a>
+                <a href="{{ url_for('services') }}" class="btn btn-outline-light medical-btn-outline">
+                    <i class="fas fa-briefcase-medical"></i>
+                    View Services
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Stats Section -->
+<section class="stats-section neural-network-bg">
+    <div class="neural-network"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-number">9+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Major Companies</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Doctors Served</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Medicine Orders</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Expertise Preview Section -->
+<section class="expertise-section molecular-bg">
+    <div class="molecular-animation"></div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="expertise-content">
+                    <h2 class="section-title">
+                        <span class="highlight-text">Specialized Expertise</span>
+                    </h2>
+                    <p class="section-description">
+                        With extensive experience at leading pharmaceutical companies including Sanofi, Novartis, Getz, and AJM, I provide comprehensive oncology medicine supply and consultation services.
+                    </p>
+                    <div class="expertise-points">
+                        <div class="expertise-point">
+                            <i class="fas fa-ribbon glow-icon"></i>
+                            <span>Oncology Medicine Specialist</span>
+                        </div>
+                        <div class="expertise-point">
+                            <i class="fas fa-network-wired glow-icon"></i>
+                            <span>Doctor & Wholesaler Network</span>
+                        </div>
+                        <div class="expertise-point">
+                            <i class="fas fa-shipping-fast glow-icon"></i>
+                            <span>Direct Patient Supply</span>
+                        </div>
+                    </div>
+                    <a href="{{ url_for('about') }}" class="btn btn-primary medical-btn">
+                        <i class="fas fa-arrow-right"></i>
+                        Learn More About Me
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="expertise-visual">
+                    <div class="floating-pills"></div>
+                    <div class="medical-cross">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

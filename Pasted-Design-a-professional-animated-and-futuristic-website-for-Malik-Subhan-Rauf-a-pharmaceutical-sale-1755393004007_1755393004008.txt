@@ -1,0 +1,72 @@
+Design a professional, animated, and futuristic website for Malik Subhan Rauf, a pharmaceutical sales and supply professional based in Rawalpindi & Islamabad.
+
+General Requirements:
+
+Use a dark theme with glowing medical accents (blue, green, neon highlights).
+
+Every section must have different advanced background animations (particles, DNA helix animation, glowing molecules, medical waves, neural networks, or floating medicine capsules).
+
+All text, icons, and objects should animate smoothly (fade, slide, hover, parallax).
+
+The website should feel alive, modern, and premium — like one of the best pharmaceutical/medical personal websites.
+
+Website Pages & Sections:
+1. Home Page
+
+Strong headline: “Malik Subhan Rauf – 9+ Years in Pharmaceutical Sales & Oncology Medicine Supply.”
+
+Background animation: DNA double helix or glowing molecules floating.
+
+Animated subtext: “Trusted by Doctors, Wholesalers & Oncology Patients.”
+
+CTA button: “Get in Touch” → scrolls to Contact Form.
+
+2. About Me Page
+
+Section Title: “Who I Am”.
+
+Animated timeline showing 9 years of experience.
+
+Mention past work at: Sanofi, Novartis, Getz, AJM (each company logo appears with animation).
+
+Background animation: heartbeat line / glowing pulse wave moving across section.
+
+Highlight role: Medical Representative, Oncology Medicine Provider, Doctor & Wholesaler Network.
+
+3. Services Page
+
+Services Offered:
+
+Supplying Oncology & Specialized Medicines
+
+Order Management for Doctors & Wholesalers
+
+Direct Patient Medicine Supply (Oncology patients)
+
+Medical Consultancy on Availability & Alternatives
+
+Each service box should have 3D hover animations (medicine icons glowing, pill bottles spinning, or molecules floating).
+
+Background animation: pharmaceutical lab theme (particles, floating capsules, or glowing chemical symbols).
+
+Add a CTA: “Order Medicines / Contact Now.”
+
+4. Contact Page
+
+Form fields: Name, Email, Phone, Medicine Requirement, Message.
+
+On submission, send data directly to maliksubi@hotmail.com (or chosen email).
+
+Success animation: green glowing checkmark / capsule dissolving into particles.
+
+Background animation: network of glowing connected dots (symbolizing supply chain/medical network).
+
+Extra Features:
+
+Sticky Header Menu: Home | About Me | Services | Contact
+
+Footer: Location (Rawalpindi & Islamabad), social icons (LinkedIn, WhatsApp, Email).
+
+Add moving background objects in each section (different per section – no repetition).
+
+Website tone: Dark futuristic + medical animations (trust + innovation).
